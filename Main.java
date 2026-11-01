@@ -5,6 +5,8 @@ import java.awt.Dimension;
 import javax.swing.JPanel;
 public class Main {
     public static void main(String[] args) {
+        JFrame.setDefaultLookAndFeelDecorated(true);
+
         JFrame gameWindow = new JFrame("Placeholder Window Title");
 
         gameWindow.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE); 
@@ -18,7 +20,8 @@ public class Main {
 
         gameWindow.pack();
         gameWindow.setLocationRelativeTo(null);
-        gameWindow.setVisible(true);
+        
         gameWindow.setResizable(false);
+        gameWindow.setVisible(true);
     }
 }
