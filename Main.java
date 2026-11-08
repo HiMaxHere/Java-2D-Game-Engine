@@ -12,8 +12,7 @@ public class Main {
         gameWindow.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE); 
         
        
-        JPanel gamePanel = new JPanel();
-        gamePanel.setPreferredSize(new Dimension(1000,1000));
+        GamePanel gamePanel = new GamePanel(1000, 1000);
         gameWindow.add(gamePanel);
 
         
